@@ -5,7 +5,7 @@
 # role = the title shown under the name (replace Role Title).
 name|role|image
 Danielle Joyce Viyar|Project Manager, Quality Assurance|danielle.png
-Rose Angela Elleazar|Front End|
+Rose Angela Elleazar|Front End|angela.jpg
 Breidan Robles|Back End|
 Sydney Pearl Dy|UI Design|sydney.png
 Max David Sapico|Documentation|
